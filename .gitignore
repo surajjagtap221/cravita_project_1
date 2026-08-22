@@ -1,0 +1,5 @@
+
+infrastructure_Code/.terraform
+infrastructure_Code/.terraform.lock.hcl
+infrastructure_Code/terraform.tfstate
+infrastructure_Code/terraform.tfstate.backup
