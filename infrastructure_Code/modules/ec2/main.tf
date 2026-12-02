@@ -4,7 +4,7 @@ resource "aws_iam_instance_profile" "Cravita_EC2_Profile" {
 }
 
 resource "aws_instance" "Bastion_Host" {
-  ami                    = "ami-0b6d9d3d33ba97d99" # Amazon Linux 2 AMI (HVM), SSD Volume Type
+  ami                    = "ami-0b6d9d3d33ba97d99" # Ubuntu Linux 2 AMI (HVM), SSD Volume Type
   instance_type          = "t3.micro"
   key_name               = "cravita-key"
   subnet_id              = var.public_subnet_1_id

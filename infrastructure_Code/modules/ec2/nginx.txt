@@ -45,7 +45,7 @@ server {
 
         server_name _;
 
-         location / {
+        location / {
         proxy_pass http://10.0.11.87:80;
 
         proxy_set_header Host $host;

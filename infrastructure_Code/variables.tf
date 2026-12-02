@@ -1,6 +1,6 @@
 variable "aws_profile" {
   type    = string
-  default = "devsecops-admin"
+  default = "devops_user"
 }
 variable "aws_region" {
   type    = string
@@ -8,7 +8,7 @@ variable "aws_region" {
 }
 variable "bucket_name" {
   type    = string
-  default = "cravita-internship-project-1"
+  default = "cravita-internship-project-1-2"
 }
 variable "project_name" {
   type    = string
